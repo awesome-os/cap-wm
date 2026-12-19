@@ -1,0 +1,15 @@
+{
+  "name": "@awesome-os/cap-wm",
+  "version": "0.0.0-tabc37910.fe3f58dc.af29b046.0",
+  "type": "module",
+  "description": "Awesome-OS Window Manager Capability — deterministic window state machine, z-order, hit-testing, floating/tiling layout solver, and JSON state serialization",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/wm.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "Apache-2.0"
+}
